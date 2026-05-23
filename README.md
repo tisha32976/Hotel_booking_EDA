@@ -95,3 +95,19 @@ Examined relationships between room categories and hotel ratings.
 ---
 
 ## Project Structure
+
+Hotel-Booking-Analysis/
+│
+├── hotel_bookings_new.ipynb
+├── Hotel Bookings Analysis Report.pdf
+├── README.md
+└── requirements.txt
+
+## Future Improvements
+
+- Interactive Dashboard using Power BI or Tableau
+- Booking Cancellation Analysis
+- Revenue Analysis
+- Customer Segmentation
+- Predictive Modeling for Demand Forecasting
+
